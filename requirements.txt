@@ -1,0 +1,21 @@
+# Projeto II - CNNs for Tiny Objects (UEMA)
+# Testado com Python 3.13 (TensorFlow só suporta Python 3.13 a partir da versão 2.20).
+
+opencv-python>=4.9
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.4
+
+# Runtime do modelo exportado do Teachable Machine
+# - keras_model.h5 : precisa de tensorflow + tf_keras (Keras 2, compatível com o .h5 do TM)
+# - model_unquant.tflite : basta o ai-edge-litert (leve); tensorflow também serve
+tensorflow==2.20.0
+tf_keras==2.20.1
+ai-edge-litert>=2.1
+
+# Coleta e aumento do dataset da web (coletar_imagens_web.py, aumentar_dataset.py)
+pillow
+imagehash
+icrawler
+ddgs
+requests

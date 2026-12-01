@@ -1,0 +1,76 @@
+{
+  "total_imagens": 107,
+  "acuracia": 0.7102803738317757,
+  "por_classe": {
+    "Fenda": {
+      "precision": 0.5714285714285714,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.5714285714285714,
+      "support": 7.0
+    },
+    "Phillips": {
+      "precision": 0.4827586206896552,
+      "recall": 1.0,
+      "f1-score": 0.6511627906976745,
+      "support": 14.0
+    },
+    "Allen": {
+      "precision": 0.2,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.2727272727272727,
+      "support": 7.0
+    },
+    "Background": {
+      "precision": 0.9821428571428571,
+      "recall": 0.6962025316455697,
+      "f1-score": 0.8148148148148148,
+      "support": 79.0
+    }
+  },
+  "macro_avg": {
+    "precision": 0.559082512315271,
+    "recall": 0.6740506329113924,
+    "f1-score": 0.5775333624170833,
+    "support": 107.0
+  },
+  "weighted_avg": {
+    "precision": 0.8387654804106623,
+    "recall": 0.7102803738317757,
+    "f1-score": 0.7420162649460628,
+    "support": 107.0
+  },
+  "matriz_confusao": {
+    "rotulos": [
+      "Fenda",
+      "Phillips",
+      "Allen",
+      "Background"
+    ],
+    "valores": [
+      [
+        4,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        14,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        3,
+        0
+      ],
+      [
+        3,
+        9,
+        12,
+        55
+      ]
+    ]
+  }
+}

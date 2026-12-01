@@ -1,0 +1,80 @@
+{
+  "quadros_amostrados": 93,
+  "quadros_transicao_excluidos": 12,
+  "quadros_avaliados": 81,
+  "acertos": 73,
+  "acuracia": 0.9012345679012346,
+  "acuracia_parafusos": 0.8333333333333334,
+  "parafusos_avaliados": 36,
+  "por_classe": {
+    "Fenda": {
+      "n": 11,
+      "acertos": 10,
+      "revocacao": 0.9090909090909091,
+      "precisao": 0.7692307692307693
+    },
+    "Phillips": {
+      "n": 8,
+      "acertos": 7,
+      "revocacao": 0.875,
+      "precisao": 1.0
+    },
+    "Allen": {
+      "n": 17,
+      "acertos": 13,
+      "revocacao": 0.7647058823529411,
+      "precisao": 0.9285714285714286
+    },
+    "Background": {
+      "n": 45,
+      "acertos": 43,
+      "revocacao": 0.9555555555555556,
+      "precisao": 0.9347826086956522
+    }
+  },
+  "matriz_confusao": {
+    "linhas": [
+      "Fenda",
+      "Phillips",
+      "Allen",
+      "Background"
+    ],
+    "colunas": [
+      "Fenda",
+      "Phillips",
+      "Allen",
+      "Background",
+      "Incerto"
+    ],
+    "valores": [
+      [
+        10,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        0,
+        1,
+        0
+      ],
+      [
+        3,
+        0,
+        13,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        43,
+        1
+      ]
+    ]
+  }
+}

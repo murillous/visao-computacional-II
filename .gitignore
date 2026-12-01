@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados (o dataset final fica no Google Drive, não no repositório)
+dataset/
+dataset_teste/
+dataset_v2_bruto/
+dataset_bruto/
+tm_upload/
+tm_upload_v2/
+v1/*
+!v1/resultados/
+v1/resultados/*
+!v1/resultados/matriz_confusao.png
+!v1/resultados/metricas.json
+*.jpg
+*.mp4
+
+# Relatório (entregue à parte)
+relatorio/
+
+# Resultados: só as figuras de métricas, as 3 capturas usadas no relatório e as anotações do teste ao vivo
+resultados/*
+!resultados/v1_tm_acuracia_por_classe.png
+!resultados/v1_tm_matriz_confusao.png
+!resultados/v2_tm_acuracia_por_classe.png
+!resultados/v2_tm_matriz_confusao.png
+!resultados/v2_tm_acuracia_por_epoca.png
+!resultados/v2_tm_perda_por_epoca.png
+!resultados/captura_20261201-165209.png
+!resultados/captura_20261201-165221.png
+!resultados/captura_20261201-165250.png
+!resultados/v2/
+!resultados/v1_no_teste_v2/
+!resultados/v2_ao_vivo/
+resultados/v2_ao_vivo/folha_quadros_*
+resultados/v2_ao_vivo/fig_casos_ao_vivo.png

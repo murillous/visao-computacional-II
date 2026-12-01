@@ -1,0 +1,18 @@
+Acurácia: 93.46% (107 imagens)
+
+              precision    recall  f1-score   support
+
+       Fenda       1.00      0.71      0.83         7
+    Phillips       0.86      0.86      0.86        14
+       Allen       0.58      1.00      0.74         7
+  Background       1.00      0.96      0.98        79
+
+    accuracy                           0.93       107
+   macro avg       0.86      0.88      0.85       107
+weighted avg       0.95      0.93      0.94       107
+
+Matriz de confusão (linhas = real, colunas = previsto):
+[[ 5  2  0  0]
+ [ 0 12  2  0]
+ [ 0  0  7  0]
+ [ 0  0  3 76]]
