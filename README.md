@@ -34,7 +34,7 @@ grava imagens da webcam em `dataset/<Classe>/` e também pode ser usado para com
 O repositório traz o código, o modelo final (`model/`), as figuras de métricas e as capturas usadas no relatório.
 As pastas de imagens (`dataset/`, `dataset_teste/`, `dataset_v2_bruto/`, `v1/`) e o vídeo não estão no
 repositório por causa do tamanho; o dataset final de treino (`dataset/`, 1200 imagens por classe) está no
-Google Drive do grupo.
+Google Drive: https://drive.google.com/drive/folders/1rmvmRaIJthZ4zIRQh7WFiNDIxKpycn5j?usp=sharing
 
 ```
 dataset/            imagens de treino, uma subpasta por classe (gerada pelo capturar_dataset.py)
