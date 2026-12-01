@@ -171,4 +171,4 @@ Resultado do v2: 73 de 81 quadros (90,1%); 30 de 36 quadros com parafuso (83,3%)
 - Pasta `dataset/` com as imagens.
 - Códigos `.py`.
 - Vídeo gravado com os resultados.
-- Relatório (.docx), entregue à parte.
+- Relatório: `Relatorio_Projeto_II.docx`.
